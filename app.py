@@ -91,6 +91,14 @@ elif page == "Model Comparison":
     st.dataframe(results)
 
     st.image("charts/model_comparison.png")
+    st.subheader("Confusion Matrix")
+
+    st.image("charts/confusion_matrix.png")
+
+    st.write(
+        "The confusion matrix shows correct "
+        "and incorrect model predictions."
+    )
 
     st.success("Selected model: Logistic Regression")
 
